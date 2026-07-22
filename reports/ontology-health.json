@@ -1,0 +1,44 @@
+{
+  "counts": {
+    "blank_nodes": 0,
+    "classes": 2,
+    "identifier_subjects": 0,
+    "labeled_typed_subjects": 664,
+    "linked_identifier_subjects": 0,
+    "measurements": 0,
+    "measurements_with_units": 0,
+    "predicates": 9,
+    "provenance_subjects": 1574,
+    "subjects": 2239,
+    "triples": 12285,
+    "typed_subjects": 2239
+  },
+  "findings": [
+    {
+      "code": "unlabeled_typed_ratio",
+      "severity": "warning",
+      "threshold": 0.7,
+      "value": 0.703439
+    }
+  ],
+  "inputs": [
+    "deterministic complete-subject 1/10 sample of brick/parc-edc-rdf.nt"
+  ],
+  "evaluation_scope":{"method":"sha256 subject partition","sample_numerator":1,"sample_denominator":10,"full_artifact_triples":148497,"full_artifact_parse":"pass"},
+  "metrics": {
+    "blank_node_ratio": 0.0,
+    "measurement_without_unit_ratio": 0.0,
+    "novel_class_ratio": 0.0,
+    "novel_predicate_ratio": 0.0,
+    "unlabeled_typed_ratio": 0.703439,
+    "unlinked_identifier_ratio": 0.0,
+    "untyped_subject_ratio": 0.0
+  },
+  "passed": true,
+  "schema_version": 1,
+  "score": 90.0,
+  "vocabulary": {
+    "novel_classes": [],
+    "novel_predicates": []
+  }
+}

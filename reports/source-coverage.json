@@ -1,0 +1,24 @@
+{
+  "converted_records": 15437,
+  "eligible_rows": 15437,
+  "excluded_nonempty_cells": 132863,
+  "explicit_exclusions": {
+    "full_rows_missing_identity": 72,
+    "matrix_rows_missing_identity": 11,
+    "predicted_analytical_fields": 132863
+  },
+  "identifier_row_coverage": 1.0,
+  "identifier_rows": 15437,
+  "interpretation": "membership evidence only; not a positive endocrine-activity assertion",
+  "list_memberships": 7412,
+  "mapped_cell_coverage": 1.0,
+  "mapped_nonempty_cells": 170902,
+  "matrix_memberships": 8435,
+  "n_hexane_source_rows": 1,
+  "record_count_coverage": 1.0,
+  "source_nonempty_cells": 304195,
+  "source_rows": 15520,
+  "source_tables": 5,
+  "triples": 148497,
+  "whole_source_nonempty_cell_coverage": 0.5626125458825079
+}
